@@ -24,7 +24,7 @@
 
   /* 2. Campaign data & interactive SVG bar chart + layer toggles */
   const CAMPAIGNS = {
-    pm: { label: 'Property Management', daily: 26.0, spend90: 2814.38, conv90: 36 },
+    pm: { label: 'Property Management', daily: 41.1, spend90: 2814.38, conv90: 36 },
     maint: { label: 'Per Max Maintenance', daily: 14.67, spend90: 1534.72, conv90: 35 },
     search: { label: 'Home Services Search', daily: 13.67, spend90: 1457.77, conv90: 14 },
     video: { label: 'YouTube Video Views', daily: 6.67, spend90: 723.64, conv90: 0 }
@@ -33,11 +33,11 @@
   const METRIC_META = {
     daily: {
       heading: 'Daily budget allocation',
-      max: 30,
-      midLabel: '$15',
-      maxLabel: '$30',
+      max: 50,
+      midLabel: '$25',
+      maxLabel: '$50',
       format: (v) => '$' + v.toFixed(2),
-      note: 'Verified Google Ads daily budgets totaling $61.01/day ($1,855/mo). Baseline starts at zero.'
+      note: 'Verified consolidated Google Ads daily budgets totaling $76.11/day ($2,315/mo; Rent in Brevard paused Dec 17). Baseline starts at zero.'
     },
     spend90: {
       heading: '90-day campaign spend',
@@ -487,9 +487,9 @@
   /* 6. Rich Hover / Focus / Tap Explainer Popover with Examples */
   const TIPS = {
     'hero-budget': {
-      title: 'Combined monthly budget ($1,855/mo)',
-      body: 'Every optimization used your existing $61.01/day ad spend with zero budget increase required.',
-      example: 'Breakdown: Property Management $26.00/day, Per Max Maintenance $14.67/day, Home Services Search $13.67/day, YouTube Video $6.67/day.'
+      title: 'Unified monthly budget ($2,315/mo)',
+      body: 'Combines One Call’s $61.01/day with $15.10/day moved from paused Rent in Brevard campaigns ($0 added combined spend).',
+      example: 'Breakdown: Property Management $41.10/day, Per Max Maintenance $14.67/day, Home Services Search $13.67/day, YouTube Video $6.67/day.'
     },
     'hero-campaigns': {
       title: 'All 4 active campaigns tuned',
@@ -507,9 +507,9 @@
       example: '35 leads on Per Max Maintenance, 36 on PerMax Property Management, and 14 on Home Services Search (plus 17,312 views on YouTube).'
     },
     'callout-spend': {
-      title: 'Daily spend rate ($61.01/day)',
-      body: 'Total combined daily budget across all four campaigns in Brevard County, Florida.',
-      example: 'Optimizing where clicks land stretches this same $61.01/day across significantly more qualified homeowner and landlord inquiries.'
+      title: 'Daily spend rate ($76.11/day)',
+      body: 'Unified daily budget across all four One Call campaigns in Brevard County after pausing Rent in Brevard on Dec 17.',
+      example: 'Moving $15.10/day from Rent in Brevard into Property Management puts the exact same combined spend behind One Call’s 2.3x lower CPA engine.'
     },
     'callout-ecl': {
       title: 'Call Tracking System Enhanced Conversions',
@@ -517,8 +517,8 @@
       example: 'Example: When an iPhone/Safari visitor submits a quote form and cookies are blocked, Google Ads still credits the exact ad click.'
     },
     'layer-pm': {
-      title: 'PerMax Property Management ($26.00/day)',
-      body: 'Your largest campaign, now routed strictly to landlord pages while preserving residential, short-term, HOA, and commercial themes.',
+      title: 'PerMax Property Management ($41.10/day)',
+      body: 'Your largest campaign, upgraded on Dec 17 with Rent in Brevard’s $15.10/day budget and routed strictly to landlord pages.',
       example: 'Example: Replaced renter and home-repair sitelinks with Get Started, Owner Resources, Contact Us, and About One Call.'
     },
     'layer-maint': {
@@ -657,9 +657,9 @@
       example: 'Example: A homeowner taps "Message" and their SMS app opens pre-filled with "Hi One Call, I’d like a quote for home maintenance in Brevard County."'
     },
     'next-rib': {
-      title: 'Consolidating Rent in Brevard (556-862-7433) into One Call',
-      body: 'Over Sep 18 to Dec 16, Rent in Brevard spent $1,637.61 for 9 leads ($181.96 CPA) across 5 budget-starved campaigns while One Call Property Management produced 36 leads at $78.18 CPA.',
-      example: 'Example: Moving $15.10/day (~$459/mo) into One Call lifts One Call to $76.11/day ($2,315/mo) with $0 extra total spend and benchmarks roughly +12 extra leads per quarter.'
+      title: 'Completed Dec 17: Rent in Brevard (556-862-7433) merged into One Call',
+      body: 'All 5 legacy Rent in Brevard campaigns ($1,637.61 90d spend / 9 leads = $181.96 CPA) were paused on Dec 17 and their $15.10/day moved to One Call Property Management ($78.18 CPA).',
+      example: 'Result: One Call now runs at $76.11/day ($2,315/mo) with $0 extra combined spend, zero two-brand auction overlap, and ~+12 benchmark leads/quarter.'
     }
   };
 
