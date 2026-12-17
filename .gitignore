@@ -1,0 +1,4 @@
+# Local-only private notes and internal audit reports (never published to GitHub Pages)
+reports/
+.DS_Store
+Thumbs.db
