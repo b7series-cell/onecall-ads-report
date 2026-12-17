@@ -25,6 +25,11 @@
     btn.addEventListener('click', () => setMode(btn.dataset.mode));
   });
 
+  const initialView = new URLSearchParams(window.location.search).get('view');
+  if (initialView && views[initialView]) {
+    setMode(initialView);
+  }
+
   /* 2. Print / Save PDF button */
   const printBtn = document.getElementById('printBtn');
   if (printBtn) {
